@@ -1,0 +1,12 @@
+# Milvus Python SDK
+pymilvus>=2.4.0
+# HTTP client for OpenAI-compatible embedding API
+httpx>=0.27.0
+# Tokenizer used by TextChunker (cl100k_base)
+tiktoken>=0.7.0
+# Numeric backend for EPA/Residual/TagMemo algorithms
+numpy>=1.26.0
+# Backend API framework
+fastapi>=0.115.0
+# ASGI server for production/dev run
+uvicorn>=0.30.0

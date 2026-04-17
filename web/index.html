@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Memory Chat</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">Memory Chat</div>
+        <div class="session">
+          <label>会话：</label>
+          <input id="session-input" type="text" placeholder="留空则自动生成" />
+          <button id="new-session">新会话</button>
+        </div>
+        <div class="filter">
+          <label>diary_name：</label>
+          <input id="diary-input" type="text" placeholder="可选，用于记忆分区" />
+          <label>core_tags：</label>
+          <input id="tags-input" type="text" placeholder="逗号分隔，可选" />
+        </div>
+        <div class="filter">
+          <label>persona：</label>
+          <textarea id="persona-input" rows="2" placeholder="可选：长期稳定的人设/偏好/规则，留空则不变更"></textarea>
+        </div>
+      </header>
+
+      <main id="messages" class="messages"></main>
+
+      <footer class="composer">
+        <textarea
+          id="input"
+          placeholder="输入消息，Ctrl/⌘ + Enter 发送"
+          rows="3"
+        ></textarea>
+        <button id="send">发送</button>
+      </footer>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
